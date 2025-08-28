@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TP5- Tableau de bord Coifly</title>
+    <link rel="stylesheet" href="assets/CSS/bootstrap.min.css" />
+  </head>
+  <body class="bg-light">
+    <div class="container-fluid">
+      <div class="row">
+        <!-- Sidebar -->
+        <nav
+          class="col-md-2 d-none d-md-block bg-white sidebar border-end vh-100"
+        >
+          <div class="p-1">
+            <h5 class="mb-4"><span>💇‍♂️</span> Coifly Admin</h5>
+            <ul class="nav flex-column mb-4">
+              <li class="nav-item">
+                <a
+                  class="nav-link active btn btn-primary text-white mb-2"
+                  href="Index.html"
+                >
+                  🏠 Tableau de bord</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-dark mb-2" href="Rendez-vous.html"
+                  >📅 Rendez-vous</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-dark mb-2" href="#"
+                  >✂️ Services & Tarifs</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-dark mb-2" href="#">👥 Clients</a>
+              </li>
+            </ul>
+            <div class="mb-2">Taux d'occupation</div>
+            <div class="progress" style="height: 20px">
+              <div class="progress-bar bg-primary" style="width: 68%">68%</div>
+            </div>
+          </div>
+        </nav>
+        <!-- Main content -->
+        <main class="col-md-10 ms-sm-auto px-4">
+          <div
+            class="d-flex justify-content-between align-items-center pt-3 pb-2 mb-3 border-bottom"
+          >
+            <h2>Tableau de bord</h2>
+            <div class="d-flex align-items-center gap-2">
+              <input
+                class="form-control"
+                type="search"
+                placeholder="Rechercher un client, RDV..."
+                style="width: 250px"
+              />
+              <div class="dropdown">
+                <button
+                  class="btn btn-outline-secondary dropdown-toggle"
+                  type="button"
+                  data-bs-toggle="dropdown"
+                >
+                  Admin
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Profil</a></li>
+                  <li><a class="dropdown-item" href="#">Déconnexion</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <!-- Stat cards -->
+          <div class="row mb-4">
+            <div class="col-md-3">
+              <div class="card shadow-sm">
+                <div class="card-body">
+                  <div class="text-muted">RDV aujourd'hui</div>
+                  <div class="h2 fw-bold">24</div>
+                  <div class="text-success">+3 vs hier</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card shadow-sm">
+                <div class="card-body">
+                  <div class="text-muted">Chiffre d'affaires (FDJ)</div>
+                  <div class="h2 fw-bold">185000</div>
+                  <div class="text-success">+12% / 7j</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card shadow-sm">
+                <div class="card-body">
+                  <div class="text-muted">Nouveaux clients</div>
+                  <div class="h2 fw-bold">9</div>
+                  <a href="#" class="text-primary">Campagne Instagram</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card shadow-sm">
+                <div class="card-body">
+                  <div class="text-muted">Avis moyen</div>
+                  <div class="h2 fw-bold">
+                    4.7 <span class="text-warning">&#9733;</span>
+                  </div>
+                  <div class="text-muted">Derniers 30 jours</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Planning & Top services -->
+          <div class="row">
+            <div class="col-md-7">
+              <div class="card shadow-sm mb-4">
+                <div
+                  class="card-header d-flex justify-content-between align-items-center"
+                >
+                  <span>Planning du 25/08/2025</span>
+                  <button class="btn btn-primary btn-sm">+ Nouveau RDV</button>
+                </div>
+                <div class="card-body p-0">
+                  <table class="table mb-0">
+                    <thead>
+                      <tr>
+                        <th>Heure</th>
+                        <th>Client</th>
+                        <th>Service</th>
+                        <th>Coiffeur</th>
+                        <th>Action</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>09:00</td>
+                        <td>Hibo A.</td>
+                        <td>Brushing</td>
+                        <td>Asha</td>
+                        <td>
+                          <button class="btn btn-outline-secondary btn-sm">
+                            Détails
+                          </button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>10:30</td>
+                        <td>Ilwad M.</td>
+                        <td>Coupe femme</td>
+                        <td>Leila</td>
+                        <td>
+                          <button class="btn btn-outline-secondary btn-sm">
+                            Détails
+                          </button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>11:00</td>
+                        <td>Ismael B.</td>
+                        <td>Coupe homme</td>
+                        <td>Yusuf</td>
+                        <td>
+                          <button class="btn btn-outline-secondary btn-sm">
+                            Détails
+                          </button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>14:00</td>
+                        <td>Amina N.</td>
+                        <td>Coloration</td>
+                        <td>Leila</td>
+                        <td>
+                          <button class="btn btn-outline-secondary btn-sm">
+                            Détails
+                          </button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>16:00</td>
+                        <td>Ahmed D.</td>
+                        <td>Barbe + coupe</td>
+                        <td>Yusuf</td>
+                        <td>
+                          <button class="btn btn-outline-secondary btn-sm">
+                            Détails
+                          </button>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <!-- Quick actions -->
+              <div class="card shadow-sm">
+                <div class="card-body d-flex gap-2">
+                  <button class="btn btn-primary flex-fill">+ RDV</button>
+                  <button class="btn btn-outline-primary flex-fill">
+                    Nouveau client
+                  </button>
+                  <button class="btn btn-outline-primary flex-fill">
+                    Nouveau service
+                  </button>
+                  <button class="btn btn-outline-secondary flex-fill">
+                    Exporter planning
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-5">
+              <div class="card shadow-sm mb-4">
+                <div class="card-header">Top services (7j)</div>
+                <div class="card-body p-0">
+                  <ul class="list-group list-group-flush">
+                    <li
+                      class="list-group-item d-flex justify-content-between align-items-center"
+                    >
+                      <div>
+                        <div class="fw-bold">Coupe homme</div>
+                        <small>45 min • FDJ 2 500</small>
+                      </div>
+                      <span class="badge bg-success fs-6">+8%</span>
+                    </li>
+                    <li
+                      class="list-group-item d-flex justify-content-between align-items-center"
+                    >
+                      <div>
+                        <div class="fw-bold">Brushing</div>
+                        <small>40 min • FDJ 3 500</small>
+                      </div>
+                      <span class="badge bg-success fs-6">+5%</span>
+                    </li>
+                    <li
+                      class="list-group-item d-flex justify-content-between align-items-center"
+                    >
+                      <div>
+                        <div class="fw-bold">Coloration</div>
+                        <small>90 min • FDJ 12 000</small>
+                      </div>
+                      <span class="badge bg-warning text-dark fs-6">=</span>
+                    </li>
+                    <li
+                      class="list-group-item d-flex justify-content-between align-items-center"
+                    >
+                      <div>
+                        <div class="fw-bold">Lissage</div>
+                        <small>120 min • FDJ 20 000</small>
+                      </div>
+                      <span class="badge bg-danger fs-6">-3%</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script src="assets/JS/bootstrap.min.js"></script>
+  </body>
+</html>
